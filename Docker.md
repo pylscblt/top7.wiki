@@ -13,16 +13,22 @@
 # PHP7 + PDO MySql
 ## Docker image for PHP
 
-- Build an image from official PHP docker repo with PDO mysql extension. `$ docker build -t lamp_v7 .`
+- Build an image from official PHP docker repo with PDO mysql extension. 
+- See [Dockerfile](https://github.com/pylscblt/top7/blob/master/docker/Dockerfile)
+- `$ docker build -t lamp_v7 .`
 
 ## Docker containers for Top7
 
-- Run the 3 containers : `$ docker-compose up`
+- Run the 3 containers 
   - apache2 + php with mysql PDO
   - mysql
   - phpMyAdmin
 
-- Attention au `php.ini`
+- `$ docker-compose up`
+- See [docker-compose.yml](https://github.com/pylscblt/top7/blob/master/docker/docker-compose.yml)
+
+
+- /!\ check `[Date]` section in `php.ini`
 ```ini
 [Date]
 ; Defines the default timezone used by the date functions
