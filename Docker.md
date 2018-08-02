@@ -1,0 +1,23 @@
+# Intro
+
+- Top7 tourne en php.5.4.45 qui était le PHP fournit par OVH en 2014 !
+- Problème, aujourd'hui PHP est en version 7 et n'est plus compatible avec la version 5. De plus les distributions Linux ne proposent plus que du PHP dernière version.
+- Donc, l'idée est d'utiliser [Docker](https://www.docker.com/) pour générer une image avec un Linux qui puisse faire tourner du PHP 5.
+- Ceci est décrit ici [docker_lamp](https://doc.ubuntu-fr.org/docker_lamp)
+
+# Usage
+
+- Pour lancer l'image `$ docker-compose up`
+- La config est définie dans [docker-compose.yml](toto)
+
+# PHP7 + PDO MySql
+## Docker image for PHP
+
+- Build an image from official PHP docker repo with PDO mysql extension. `$ docker build -t lamp_v7 .`
+
+## Docker containers for Top7
+
+- Run the 3 containers : `$ docker-compose up`
+  - apache2 + php with mysql PDO
+  - mysql
+  - phpMyAdmin
