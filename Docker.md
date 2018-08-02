@@ -8,7 +8,7 @@
 # Usage
 
 - Pour lancer l'image `$ docker-compose up`
-- La config est définie dans [docker-compose.yml](toto)
+- La config est définie dans [docker-compose.yml](https://github.com/pylscblt/top7/blob/master/docker/docker-compose.yml)
 
 # PHP7 + PDO MySql
 ## Docker image for PHP
