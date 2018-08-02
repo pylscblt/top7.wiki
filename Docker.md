@@ -21,3 +21,11 @@
   - apache2 + php with mysql PDO
   - mysql
   - phpMyAdmin
+
+- Attention au `php.ini`
+```ini
+[Date]
+; Defines the default timezone used by the date functions
+; http://php.net/date.timezone
+date.timezone = "Europe/Paris"
+```
