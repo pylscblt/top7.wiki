@@ -5,21 +5,21 @@
 - Donc, l'idée est d'utiliser [Docker](https://www.docker.com/) pour générer une image avec un Linux qui puisse faire tourner du PHP 5.
 - Ceci est décrit ici [docker_lamp](https://doc.ubuntu-fr.org/docker_lamp)
 
-# Usage
+# Test
 
-- Pour lancer l'image `$ docker-compose up`
-- La config est définie dans [docker-compose.yml](https://github.com/pylscblt/top7/blob/master/docker/docker-compose.yml)
+- Pour lancer le site en local `$ docker-compose up`
+- La config est définie dans [docker-compose.yml](https://github.com/pylscblt/top7/blob/master/test/docker-compose.yml)
 
 # PHP7 + PDO MySql
 ## Docker image for PHP
 
-- Build an image from official PHP docker repo with PDO mysql extension. 
-- See [Dockerfile](https://github.com/pylscblt/top7/blob/master/docker/Dockerfile)
+- Build the PHP image with PDO mysql extension. 
+- See [Dockerfile](https://github.com/pylscblt/top7/blob/master/test/Dockerfile)
 - `$ docker build -t lamp_v7 .`
 
-## Docker containers for Top7
+## LAMP server in docker for Top7
 
-- Run the 3 containers 
+- Run the 3 services 
   - apache2 + php with mysql PDO
   - mysql
   - phpMyAdmin
